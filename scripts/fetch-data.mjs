@@ -13,7 +13,7 @@ mkdirSync(out, { recursive: true });
 
 // FRED rejects browser user agents and the OECD API errors without one, so we send a plain bot UA;
 // the Alaska PFD site needs a browser one.
-const UA = 'post-labor-wiki data snapshot (https://github.com/ponzgpt/post-labor-wiki)';
+const UA = 'post-labor-wiki data snapshot (https://github.com/javierponz/post-labor-wiki)';
 const FRED = (code) => `https://fred.stlouisfed.org/graph/fredgraph.csv?id=${code}`;
 const OWID = (slug) => `https://ourworldindata.org/grapher/${slug}.csv?v=1&csvType=full&useColumnShortNames=true`;
 const fred = (source, code) => ({ source, url: FRED(code) });

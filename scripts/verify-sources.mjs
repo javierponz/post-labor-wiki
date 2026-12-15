@@ -5,7 +5,7 @@ import { join } from 'node:path';
 
 const root = new URL('..', import.meta.url).pathname;
 const sources = JSON.parse(readFileSync(join(root, 'research/sources.json'), 'utf8'));
-const UA = 'post-labor-wiki source verifier (https://github.com/ponzgpt/post-labor-wiki)';
+const UA = 'post-labor-wiki source verifier (https://github.com/javierponz/post-labor-wiki)';
 
 async function checkDoi(s) {
   const r = await fetch(`https://api.crossref.org/works/${encodeURIComponent(s.doi)}`, { headers: { 'User-Agent': UA } });
